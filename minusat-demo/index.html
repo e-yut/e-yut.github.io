@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>MinusAT demo</title>
+<style>
+  :root { --bg:#0f172a; --text:#e2e8f0; --muted:#94a3b8; --accent:#38bdf8; }
+  @media (prefers-color-scheme: light) {
+    :root { --bg:#f8fafc; --text:#0f172a; --muted:#475569; --accent:#0369a1; }
+  }
+  body { margin:0; font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); }
+  main { max-width:1100px; margin:0 auto; padding:2rem 1.25rem 3rem; }
+  h1 { font-size:1.7rem; margin:0 0 .4rem; }
+  p { color:var(--muted); }
+  video { width:100%; aspect-ratio:16/9; background:#000; border-radius:12px; margin:1rem 0; }
+  a { color:var(--accent); }
+  .row { display:flex; gap:1.2rem; flex-wrap:wrap; }
+</style>
+</head>
+<body>
+<main>
+  <h1>MinusAT &ndash; ULT freezer sample manager</h1>
+  <p>A 2-minute walkthrough: find any sample in the &minus;80 &deg;C freezers in seconds, see exactly which freezer, shelf, rack, drawer, box and position it is in, and keep the catalogue up to date from your desktop or phone. The video is silent with on-screen captions.</p>
+  <video controls playsinline preload="metadata" src="MinusAT-demo.mp4"></video>
+  <p class="row">
+    <a href="https://su-ils1-3rd:323/">Open MinusAT (ILS1 lab network only)</a>
+    <a href="MinusAT-demo.mp4" download>Download the video</a>
+    <a href="../">e-yut.github.io</a>
+  </p>
+  <p>Designed for ILS1 3rd.</p>
+</main>
+</body>
+</html>
